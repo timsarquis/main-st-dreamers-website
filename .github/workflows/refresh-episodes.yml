@@ -52,17 +52,17 @@ jobs:
             echo "changed=false" >> "$GITHUB_OUTPUT"
           fi
       - name: Prepare only public website files
-        if: github.event_name == 'push' || steps.commit.outputs.changed == 'true'
+        if: github.event_name != 'schedule' || steps.commit.outputs.changed == 'true'
         run: |
           mkdir /tmp/website
           cp *.html *.css *.js robots.txt sitemap.xml .nojekyll /tmp/website/
           if [ -f CNAME ]; then cp CNAME /tmp/website/; fi
           cp -R assets about podcast shop park-scout /tmp/website/
       - uses: actions/upload-pages-artifact@v3
-        if: github.event_name == 'push' || steps.commit.outputs.changed == 'true'
+        if: github.event_name != 'schedule' || steps.commit.outputs.changed == 'true'
         with:
           path: /tmp/website
       - name: Publish synchronized website
         id: deployment
-        if: github.event_name == 'push' || steps.commit.outputs.changed == 'true'
+        if: github.event_name != 'schedule' || steps.commit.outputs.changed == 'true'
         uses: actions/deploy-pages@v4
