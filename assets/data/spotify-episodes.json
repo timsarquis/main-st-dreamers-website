@@ -1,6 +1,15 @@
 {
   "episodes": [
     {
+      "id": "5l0RS4ze4MnItGjwO6vB9Y",
+      "uri": "spotify:episode:5l0RS4ze4MnItGjwO6vB9Y",
+      "url": "https://open.spotify.com/episode/5l0RS4ze4MnItGjwO6vB9Y",
+      "title": "Would You Rather: Free Disney Trips or a Day with Walt?",
+      "releaseDate": "2026-12-01",
+      "durationMs": 3421866,
+      "hasVideo": true
+    },
+    {
       "id": "18GJnLeWmUWtBcj5WUZjlN",
       "uri": "spotify:episode:18GJnLeWmUWtBcj5WUZjlN",
       "url": "https://open.spotify.com/episode/18GJnLeWmUWtBcj5WUZjlN",
@@ -98,17 +107,8 @@
       "releaseDate": "2026-05-26",
       "durationMs": 4383888,
       "hasVideo": false
-    },
-    {
-      "id": "7A0tWoVseO8blgd7VXlHM8",
-      "uri": "spotify:episode:7A0tWoVseO8blgd7VXlHM8",
-      "url": "https://open.spotify.com/episode/7A0tWoVseO8blgd7VXlHM8",
-      "title": "Inside Disneyland’s Club 33",
-      "releaseDate": "2026-05-13",
-      "durationMs": 5208320,
-      "hasVideo": true
     }
   ],
-  "updatedAt": "2026-11-30T02:14:11.358504+00:00",
+  "updatedAt": "2026-12-01T19:57:08.731591+00:00",
   "stale": false
 }
