@@ -122,3 +122,24 @@ if (showcase) {
 
   show(0, false);
 }
+
+// The GIF loops without audio. Keep a useful still for reduced motion and
+// provide an explicit control to stop the animation at any time.
+const appPreview = document.querySelector("#scout-preview-image");
+const previewControl = document.querySelector("#scout-preview-control");
+if (appPreview && previewControl) {
+  const poster = appPreview.getAttribute("src");
+  const animation = appPreview.dataset.animation;
+  const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let playing = false;
+  function setPreviewPlaying(next) {
+    playing = next;
+    appPreview.src = playing ? animation : poster;
+    previewControl.textContent = playing ? "Pause preview" : "Play preview";
+    previewControl.setAttribute("aria-label", playing ? "Pause app preview animation" : "Play app preview animation");
+  }
+  previewControl.hidden = false;
+  previewControl.addEventListener("click", () => setPreviewPlaying(!playing));
+  motion.addEventListener("change", (event) => setPreviewPlaying(!event.matches));
+  setPreviewPlaying(!motion.matches);
+}

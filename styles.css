@@ -740,3 +740,61 @@ footer small { grid-column: 1 / -1; padding-top: 25px; color: rgba(255,255,255,.
   .scout-feature-detail { font-size: 11px; }
 
 }
+
+/* Park Scout 2.0: preview, resort coverage and Watch companion. */
+.scout-hero .scout-preview {
+  width: min(100%, 300px);
+  min-height: 0;
+  gap: 14px;
+}
+.scout-preview-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 25px;
+  box-shadow: 0 24px 65px rgba(4,19,33,.32);
+}
+.scout-preview-control {
+  border: 1px solid rgba(255,255,255,.45);
+  background: transparent;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 99px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+}
+.scout-preview-control:hover, .scout-preview-control:focus-visible {
+  background: white;
+  color: var(--ink);
+}
+.scout-preview-control[hidden] { display: none; }
+.scout-hero h1 { font-size: clamp(48px, 6.2vw, 95px); line-height: .99; }
+.scout-resorts { background: white; }
+.scout-resort-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 20px;
+}
+.scout-resort-grid article {
+  padding: clamp(24px,4vw,48px);
+  border-radius: 18px;
+  background: #eaf5f2;
+  border: 1px solid var(--line);
+}
+.scout-resort-grid article:nth-child(2) { background: #f6ecf1; }
+.scout-resort-grid h3 { font: 400 clamp(28px,3vw,42px)/1.1 var(--serif); margin: 0 0 22px; }
+.scout-resort-grid ul { list-style: none; padding: 0; margin: 0; }
+.scout-resort-grid li { border-top: 1px solid var(--line); padding: 12px 0; line-height: 1.35; }
+.scout-watch-feature { grid-template-columns: 1fr; justify-items: center; gap: 30px; }
+.scout-watch-feature .scout-feature-copy { max-width: 820px; text-align: center; }
+.scout-watch-overview { width: min(100%,1000px); height: auto; border-radius: 18px; }
+.scout-widget-media { width: min(100%,260px); margin: 0; justify-self: center; }
+.scout-widget-media img { width: 100%; height: auto; display: block; border-radius: 24px; box-shadow: 0 16px 35px rgba(13,43,70,.14); }
+@media (max-width: 800px) {
+  .scout-hero .scout-preview { width: min(100%,260px); }
+  .scout-resort-grid { grid-template-columns: 1fr; }
+  .scout-watch-feature .scout-feature-copy { text-align: left; }
+}
