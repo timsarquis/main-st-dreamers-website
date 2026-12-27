@@ -45,3 +45,7 @@ The existing `.github/workflows/refresh-episodes.yml` runs at minutes 17 and 47 
 ## Park Scout 2.0 website refresh (December 26, 2026)
 
 Updated the canonical Park Scout page and homepage introduction for the owner-confirmed public 2.0 release. The source for the product changes is the December 24 Park Scout Disney World README and AGENTS handoff, with current App Store preview and Watch creative from Project Compas. Coverage includes all six parks, park-local alert timing, Park Picks and height guidance, Home Screen widgets, Apple Watch and updated comparison/FAQ/SEO data. The hero uses the 30-second Park Picks App Store preview converted to a silent looping 400-pixel-wide, 8 fps GIF, with a still poster and pause/reduced-motion support. Existing App Store URL, privacy policy, pricing and deployment configuration are preserved.
+
+### Smoother Park Scout preview (December 26, 2026)
+
+Replaced the 8 fps animated GIF in the hero with the owner-approved silent 30 fps H.264 MP4 (532 × 1152, 30 seconds, approximately 1.5 MB). The video uses native looping and inline playback, retains the poster and accessible play/pause control, and respects reduced-motion preferences. The previous GIF remains in the assets directory for compatibility with older cached pages but is no longer loaded by the current page.
