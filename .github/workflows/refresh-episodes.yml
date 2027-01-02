@@ -57,7 +57,7 @@ jobs:
           mkdir /tmp/website
           cp *.html *.css *.js robots.txt sitemap.xml .nojekyll /tmp/website/
           if [ -f CNAME ]; then cp CNAME /tmp/website/; fi
-          cp -R assets about podcast shop park-scout /tmp/website/
+          cp -R assets about podcast shop park-scout studio-scout /tmp/website/
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'schedule' || steps.commit.outputs.changed == 'true'
         with:
